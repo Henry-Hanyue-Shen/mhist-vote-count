@@ -1,0 +1,18 @@
+# MHIST images, annotations and per-image records stay out of the repository.
+data/
+mhist/
+synthetic_data/
+runs/
+predictions/
+annotations.csv
+predictions.csv
+
+# model weights
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/

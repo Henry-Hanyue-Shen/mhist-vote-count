@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Rotation-Consistent Vote-Count Regression for MHIST"
+type: software
+license: MIT
+authors:
+  - family-names: Shen
+    given-names: Hanyue
+  - family-names: Liao
+    given-names: Xinling
+preferred-citation:
+  type: conference-paper
+  title: "Rotation-Consistent Vote-Count Regression is Effective for MHIST Classification"
+  authors:
+    - family-names: Shen
+      given-names: Hanyue
+    - family-names: Liao
+      given-names: Xinling
+  collection-title: "Proceedings of the International Conference on Computer Vision Theory and Applications (VISAPP)"
+  year: 2027

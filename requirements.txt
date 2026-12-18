@@ -1,0 +1,12 @@
+# The stack the paper's models were trained with (Python 3.11, CUDA 12.4).
+--index-url https://download.pytorch.org/whl/cu124
+--extra-index-url https://pypi.org/simple
+
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+timm==1.0.24
+numpy==2.2.6
+scipy==1.16.3
+scikit-learn==1.9.0
+pillow==12.0.0
+matplotlib==3.10.7

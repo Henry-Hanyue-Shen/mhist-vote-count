@@ -1,0 +1,12 @@
+id,model,parameters_m,auroc,accuracy_pct,auroc_se,accuracy_se,source,location
+1,ViT-T,5.5,0.9199,84.63,0.0007,0.33,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+2,BoTNet-50,18.8,0.9236,85.96,0.0060,0.85,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+3,ResNet-50x1,23.5,0.9329,86.90,0.0028,0.50,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+4,Inception V3,24.3,0.9393,86.80,0.0051,1.19,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+5,Swin-T,27.5,0.9425,86.98,0.0019,0.66,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+6,ConvNeXt-T,27.8,0.9497,88.43,0.0011,0.34,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+7,GasHis,40.6,0.9444,87.43,0.0042,0.56,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+8,Swin-L,194,0.9506,87.92,0.0025,0.27,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+9,ConvNeXt-L,196,0.9539,88.56,0.0009,0.67,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+10,ResNet-152x2,232,0.9372,87.29,0.0039,0.78,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
+11,ViT-L,303,0.9235,85.81,0.0097,1.20,https://arxiv.org/html/2204.05044v2,Section 2.2 and Table 2 MHIST
