@@ -117,4 +117,4 @@ MHIST is released under a research-use agreement. This repository holds code and
 
 ## License
 
-MIT, see `LICENSE`.
+MIT + NO CLAUDE License (MITNC-1.0), see `LICENSE`.

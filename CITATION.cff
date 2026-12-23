@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "Rotation-Consistent Vote-Count Regression for MHIST"
 type: software
-license: MIT
+license-url: "https://github.com/Henry-Hanyue-Shen/mhist-vote-count/blob/main/LICENSE"
 authors:
   - family-names: Shen
     given-names: Hanyue
